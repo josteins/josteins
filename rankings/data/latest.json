@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-11-23",
   "window": [
-    "2025-11-17",
-    "2026-11-16"
+    "2025-11-24",
+    "2026-11-23"
   ],
   "months": [
     "2025-12-01",
@@ -25,23 +25,23 @@
       "key": "jostein",
       "name": "Jostein",
       "accounts": {
-        "josteins": 33798,
+        "josteins": 33724,
         "jostein-sven": 1
       },
-      "total": 33799,
+      "total": 33725,
       "months": [
         2803,
         1289,
         1929,
-        2041,
+        2046,
         2582,
-        5280,
-        3275,
-        4151,
-        2480,
+        5260,
+        3274,
+        4134,
+        2483,
         2680,
         2743,
-        987
+        1651
       ],
       "prs": [
         257,
@@ -61,8 +61,8 @@
         {
           "key": "norway",
           "label": "Norway",
-          "rank": 4,
-          "listed": 255
+          "rank": 8,
+          "listed": 254
         },
         {
           "key": "uk",
@@ -78,133 +78,133 @@
       "key": "norway",
       "label": "Norway",
       "source": "https://committers.top/norway_private",
-      "generated": "2026-10-30",
-      "listed": 255,
+      "generated": "2026-11-17",
+      "listed": 254,
       "users": [
+        {
+          "login": "daster79",
+          "name": "Fredrik",
+          "contribs": 491585
+        },
         {
           "login": "marcusramberg",
           "name": "Marcus Ramberg",
-          "contribs": 76275
-        },
-        {
-          "login": "w3bdesign",
-          "name": "Daniel Fjeldstad",
-          "contribs": 39107
+          "contribs": 62403
         },
         {
           "login": "einari",
           "name": "Einar Ingebrigtsen",
-          "contribs": 35427
+          "contribs": 45336
         },
         {
           "login": "oysteinkrog",
           "name": "\u00d8ystein Krog",
-          "contribs": 33047
+          "contribs": 41665
+        },
+        {
+          "login": "w3bdesign",
+          "name": "Daniel Fjeldstad",
+          "contribs": 40169
         },
         {
           "login": "prasadus92",
           "name": "Prasad Subrahmanya",
-          "contribs": 31808
+          "contribs": 36295
         },
         {
           "login": "AndyMik90",
           "name": "Andr\u00e9 Mikalsen",
-          "contribs": 31638
+          "contribs": 35297
         },
         {
-          "login": "khaliqgant",
-          "name": "Khaliq",
-          "contribs": 30053
+          "login": "kasperrt",
+          "name": "Kasper Rynning-T\u00f8nnesen",
+          "contribs": 30428
         },
         {
           "login": "HelgeSverre",
           "name": "Helge Sverre",
-          "contribs": 25297
+          "contribs": 28310
         },
         {
           "login": "eonist",
           "name": "Andr\u00e9 J",
-          "contribs": 25073
-        },
-        {
-          "login": "estensen",
-          "name": "H\u00e5vard Anda Winninge",
-          "contribs": 23273
+          "contribs": 26615
         },
         {
           "login": "peters",
           "name": "Peter Rekdal Khan-Sunde",
-          "contribs": 21739
+          "contribs": 24686
         },
         {
           "login": "joexbayer",
           "name": "Joe Bayer",
-          "contribs": 19878
+          "contribs": 22910
         },
         {
           "login": "andeplane",
           "name": "Anders Hafreager",
-          "contribs": 18743
+          "contribs": 22443
         },
         {
           "login": "raphw",
           "name": "Rafael Winterhalter",
-          "contribs": 18544
+          "contribs": 19999
         },
         {
-          "login": "kennethlynne",
-          "name": "Kenneth Lynne",
-          "contribs": 17856
+          "login": "Habitats",
+          "name": "Patrick Skjennum",
+          "contribs": 19755
         },
         {
           "login": "henrist",
           "name": "Henrik Steen",
-          "contribs": 17443
+          "contribs": 19640
         },
         {
-          "login": "marksverdhei",
-          "name": "Markus / Mark",
-          "contribs": 16569
-        },
-        {
-          "login": "daster79",
-          "name": "Fred",
-          "contribs": 16045
-        },
-        {
-          "login": "s-smits",
-          "name": "Stijn",
-          "contribs": 15204
-        },
-        {
-          "login": "danielbentes",
-          "name": "Daniel Bentes",
-          "contribs": 14792
-        },
-        {
-          "login": "Reketino",
-          "name": "Bear Even Lyngstad",
-          "contribs": 14781
-        },
-        {
-          "login": "AlmazErmilov",
-          "name": "Almaz Ermilov",
-          "contribs": 14742
+          "login": "romixlab",
+          "name": "Roman Isaikin",
+          "contribs": 19114
         },
         {
           "login": "Starefossen",
           "name": "Hans Kristian Flaatten",
-          "contribs": 13570
+          "contribs": 18980
         },
         {
-          "login": "phaza",
-          "name": "Peter Haza",
-          "contribs": 13333
+          "login": "kennethlynne",
+          "name": "Kenneth Lynne",
+          "contribs": 17947
         },
         {
-          "login": "simeneide",
-          "name": "Simen",
-          "contribs": 13056
+          "login": "Hammerstad",
+          "name": "Eirik Mildestveit Hammerstad",
+          "contribs": 17707
+        },
+        {
+          "login": "damsleth",
+          "name": "CJ Damsleth",
+          "contribs": 17308
+        },
+        {
+          "login": "gjermundgaraba",
+          "name": "Gjermund Garaba",
+          "contribs": 17151
+        },
+        {
+          "login": "marksverdhei",
+          "name": "Markus / Mark",
+          "contribs": 16429
+        },
+        {
+          "login": "s-smits",
+          "name": "Stijn",
+          "contribs": 16289
+        },
+        {
+          "login": "Reketino",
+          "name": "Bear Even Lyngstad",
+          "contribs": 15898
         }
       ]
     },
