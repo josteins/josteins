@@ -82,5 +82,24 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-14",
+    "people": {
+      "jostein": {
+        "total": 31885,
+        "ranks": {
+          "norway": 1,
+          "uk": 1
+        }
+      },
+      "sean": {
+        "total": 7592,
+        "ranks": {
+          "norway": 66,
+          "uk": 51
+        }
+      }
+    }
   }
 ]

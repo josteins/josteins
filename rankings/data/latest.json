@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "window": [
-    "2025-12-08",
-    "2026-12-07"
+    "2025-12-15",
+    "2026-12-14"
   ],
   "months": [
     "2026-01-01",
@@ -25,23 +25,23 @@
       "key": "jostein",
       "name": "Jostein",
       "accounts": {
-        "josteins": 32738,
+        "josteins": 31884,
         "jostein-sven": 1
       },
-      "total": 32739,
+      "total": 31885,
       "months": [
         1289,
         1929,
         2038,
         2582,
-        5280,
-        3265,
-        4187,
+        5275,
+        3276,
+        4143,
         2480,
         2681,
         2743,
         2161,
-        85
+        499
       ],
       "prs": [
         36,
@@ -71,6 +71,56 @@
           "listed": 256
         }
       ]
+    },
+    {
+      "key": "sean",
+      "name": "Sean",
+      "accounts": {
+        "seansvendsen": 7592
+      },
+      "total": 7592,
+      "months": [
+        57,
+        33,
+        515,
+        0,
+        0,
+        5,
+        29,
+        38,
+        1503,
+        2671,
+        2088,
+        649
+      ],
+      "prs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "boards": [
+        {
+          "key": "norway",
+          "label": "Norway",
+          "rank": 66,
+          "listed": 255
+        },
+        {
+          "key": "uk",
+          "label": "UK",
+          "rank": 51,
+          "listed": 256
+        }
+      ]
     }
   ],
   "boards": [
@@ -78,133 +128,133 @@
       "key": "norway",
       "label": "Norway",
       "source": "https://committers.top/norway_private",
-      "generated": "2026-12-05",
+      "generated": "2026-12-10",
       "listed": 255,
       "users": [
         {
-          "login": "kennethlynne",
-          "name": "Kenneth Lynne",
-          "contribs": 19150
-        },
-        {
           "login": "heumn",
           "name": "Nikolai Heum",
-          "contribs": 19003
+          "contribs": 19276
+        },
+        {
+          "login": "kennethlynne",
+          "name": "Kenneth Lynne",
+          "contribs": 19263
         },
         {
           "login": "lemonsaurus",
           "name": "Leon Sand\u00f8y",
-          "contribs": 18118
-        },
-        {
-          "login": "AlmazErmilov",
-          "name": "Almaz Ermilov",
-          "contribs": 17490
+          "contribs": 18309
         },
         {
           "login": "prasmussen",
           "name": "Petter",
-          "contribs": 17455
+          "contribs": 18234
         },
         {
-          "login": "phaza",
-          "name": "Peter Haza",
-          "contribs": 17230
+          "login": "AlmazErmilov",
+          "name": "Almaz Ermilov",
+          "contribs": 17900
         },
         {
           "login": "s-smits",
           "name": "Stijn",
-          "contribs": 17159
+          "contribs": 17331
+        },
+        {
+          "login": "phaza",
+          "name": "Peter Haza",
+          "contribs": 17276
         },
         {
           "login": "datagutt",
           "name": "Thomas Lekanger",
-          "contribs": 16435
+          "contribs": 16877
         },
         {
           "login": "marksverdhei",
           "name": "Markus / Mark",
-          "contribs": 16312
+          "contribs": 16238
         },
         {
           "login": "alu042",
           "name": "Alexander Lundervold",
-          "contribs": 16024
-        },
-        {
-          "login": "odinho",
-          "name": "Odin H\u00f8rthe-Omdal Urdland",
-          "contribs": 15579
-        },
-        {
-          "login": "0Chencc",
-          "name": "0chencc",
-          "contribs": 13679
-        },
-        {
-          "login": "hamzafer",
-          "name": "Hamza Zafar",
-          "contribs": 13215
-        },
-        {
-          "login": "eiriksm",
-          "name": "Eirik Stanghelle Morland",
-          "contribs": 13198
-        },
-        {
-          "login": "aurorascharff",
-          "name": "Aurora Scharff",
-          "contribs": 12999
-        },
-        {
-          "login": "elektronaut",
-          "name": "Inge J\u00f8rgensen",
-          "contribs": 12981
-        },
-        {
-          "login": "houshuang",
-          "name": "Stian H\u00e5klev",
-          "contribs": 12586
-        },
-        {
-          "login": "domenicosolazzo",
-          "name": "Domenico Solazzo",
-          "contribs": 12543
-        },
-        {
-          "login": "antonbabenko",
-          "name": "Anton Babenko",
-          "contribs": 12241
-        },
-        {
-          "login": "rodrigovidal",
-          "name": "Rodrigo Vidal",
-          "contribs": 12234
-        },
-        {
-          "login": "bjornreppen",
-          "name": "Bj\u00f8rn Reppen",
-          "contribs": 12177
-        },
-        {
-          "login": "stigsb",
-          "name": "Stig Bakken",
-          "contribs": 11980
-        },
-        {
-          "login": "oyvindberg",
-          "name": "\u00d8yvind Raddum Berg",
-          "contribs": 11935
-        },
-        {
-          "login": "arnemolland",
-          "name": "Arne Molland",
-          "contribs": 11570
+          "contribs": 16172
         },
         {
           "login": "chrfalch",
           "name": "Christian Falch",
-          "contribs": 11501
+          "contribs": 16035
+        },
+        {
+          "login": "odinho",
+          "name": "Odin H\u00f8rthe-Omdal Urdland",
+          "contribs": 15917
+        },
+        {
+          "login": "hamzafer",
+          "name": "Hamza Zafar",
+          "contribs": 14156
+        },
+        {
+          "login": "0Chencc",
+          "name": "0chencc",
+          "contribs": 13823
+        },
+        {
+          "login": "eiriksm",
+          "name": "Eirik Stanghelle Morland",
+          "contribs": 13206
+        },
+        {
+          "login": "aurorascharff",
+          "name": "Aurora Scharff",
+          "contribs": 13181
+        },
+        {
+          "login": "domenicosolazzo",
+          "name": "Domenico Solazzo",
+          "contribs": 12998
+        },
+        {
+          "login": "antonbabenko",
+          "name": "Anton Babenko",
+          "contribs": 12845
+        },
+        {
+          "login": "elektronaut",
+          "name": "Inge J\u00f8rgensen",
+          "contribs": 12806
+        },
+        {
+          "login": "houshuang",
+          "name": "Stian H\u00e5klev",
+          "contribs": 12672
+        },
+        {
+          "login": "bjornreppen",
+          "name": "Bj\u00f8rn Reppen",
+          "contribs": 12502
+        },
+        {
+          "login": "rodrigovidal",
+          "name": "Rodrigo Vidal",
+          "contribs": 12210
+        },
+        {
+          "login": "stigsb",
+          "name": "Stig Bakken",
+          "contribs": 12094
+        },
+        {
+          "login": "arnemolland",
+          "name": "Arne Molland",
+          "contribs": 11945
+        },
+        {
+          "login": "oyvindberg",
+          "name": "\u00d8yvind Raddum Berg",
+          "contribs": 11938
         }
       ]
     },
@@ -212,133 +262,133 @@
       "key": "uk",
       "label": "UK",
       "source": "https://committers.top/uk_private",
-      "generated": "2026-12-04",
+      "generated": "2026-12-09",
       "listed": 256,
       "users": [
         {
-          "login": "robashton",
-          "name": "His Excellence Sir Professional of Rob upon Ashtonburyshirester",
-          "contribs": 19932
-        },
-        {
           "login": "cr0hn",
           "name": "Daniel Alfocea",
-          "contribs": 19822
-        },
-        {
-          "login": "chidiwilliams",
-          "name": "Chidi Williams",
-          "contribs": 19387
-        },
-        {
-          "login": "jasonkneen",
-          "name": "Jason Kneen",
-          "contribs": 19031
+          "contribs": 19694
         },
         {
           "login": "andreis",
           "name": "Andrei Simionescu",
-          "contribs": 18757
+          "contribs": 19532
+        },
+        {
+          "login": "chidiwilliams",
+          "name": "Chidi Williams",
+          "contribs": 19531
         },
         {
           "login": "danielroe",
           "name": "Daniel Roe",
-          "contribs": 17664
+          "contribs": 19350
+        },
+        {
+          "login": "jasonkneen",
+          "name": "Jason Kneen",
+          "contribs": 18983
         },
         {
           "login": "ryoppippi",
           "name": "ryoppippi",
-          "contribs": 17290
+          "contribs": 17966
         },
         {
           "login": "airscholar",
           "name": "Yusuf Ganiyu",
-          "contribs": 16955
+          "contribs": 16837
         },
         {
           "login": "iHiD",
           "name": "Jeremy Walker",
-          "contribs": 15574
+          "contribs": 16155
         },
         {
           "login": "steveruizok",
           "name": "Steve Ruiz",
-          "contribs": 15378
+          "contribs": 15813
         },
         {
           "login": "iannuttall",
           "name": "ian nuttall",
-          "contribs": 14278
+          "contribs": 14553
         },
         {
           "login": "ncw",
           "name": "Nick Craig-Wood",
-          "contribs": 13439
-        },
-        {
-          "login": "isair",
-          "name": "Baris Sencan",
-          "contribs": 13068
-        },
-        {
-          "login": "danhper",
-          "name": "Daniel Perez",
-          "contribs": 13025
-        },
-        {
-          "login": "ahkohd",
-          "name": "Victor Aremu",
-          "contribs": 12622
-        },
-        {
-          "login": "pikax",
-          "name": "Carlos Rodrigues",
-          "contribs": 12353
+          "contribs": 14417
         },
         {
           "login": "isaachinman",
           "name": "Isaac Hinman",
-          "contribs": 12170
+          "contribs": 14388
         },
         {
-          "login": "benaadams",
-          "name": "Ben {chmark} Adams",
-          "contribs": 12134
+          "login": "ahkohd",
+          "name": "Victor Aremu",
+          "contribs": 13810
         },
         {
-          "login": "aktech",
-          "name": "Amit Kumar",
-          "contribs": 12096
+          "login": "isair",
+          "name": "Baris Sencan",
+          "contribs": 13533
         },
         {
-          "login": "LalitMaganti",
-          "name": "Lalit Maganti",
-          "contribs": 11855
+          "login": "danhper",
+          "name": "Daniel Perez",
+          "contribs": 13261
         },
         {
-          "login": "salmanmkc",
-          "name": "Salman Muin Kayser Chishti",
-          "contribs": 11777
-        },
-        {
-          "login": "NotAFlightRisk",
-          "name": "Peng",
-          "contribs": 11271
+          "login": "pikax",
+          "name": "Carlos Rodrigues",
+          "contribs": 12589
         },
         {
           "login": "padolsey",
           "name": "James Padolsey",
-          "contribs": 11222
+          "contribs": 12455
         },
         {
-          "login": "flexiondotorg",
-          "name": "Martin Wimpress",
-          "contribs": 11216
+          "login": "benaadams",
+          "name": "Ben {chmark} Adams",
+          "contribs": 12326
+        },
+        {
+          "login": "aktech",
+          "name": "Amit Kumar",
+          "contribs": 12261
+        },
+        {
+          "login": "salmanmkc",
+          "name": "Salman Muin Kayser Chishti",
+          "contribs": 12150
+        },
+        {
+          "login": "NotAFlightRisk",
+          "name": "Peng",
+          "contribs": 11845
+        },
+        {
+          "login": "LalitMaganti",
+          "name": "Lalit Maganti",
+          "contribs": 11841
         },
         {
           "login": "mksglu",
           "name": "Mert K\u00f6seo\u011flu",
-          "contribs": 11149
+          "contribs": 11676
+        },
+        {
+          "login": "flexiondotorg",
+          "name": "Martin Wimpress",
+          "contribs": 11370
+        },
+        {
+          "login": "rohitg00",
+          "name": "Rohit Ghumare",
+          "contribs": 11060
         }
       ]
     }
